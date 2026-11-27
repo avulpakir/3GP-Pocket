@@ -1,0 +1,9 @@
+# System requirements for convert_lava_a1.sh (not Python/pip packages)
+bash >= 4.0
+ffmpeg with MPEG-4 Part 2 encoder, AAC encoder, and 3GP/MP4/AVI muxers
+find (findutils)
+coreutils (mkdir, mktemp, mv, rm, dirname, basename)
+
+# Optional: required only for these codec selections
+ffmpeg H.263 encoder (for --video h263)
+ffmpeg libopencore_amrnb encoder (for --audio amr)
